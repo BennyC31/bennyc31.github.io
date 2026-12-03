@@ -1,25 +1,15 @@
-# My GitHub Pages
-Provides links and information to personal and project pages.
+# Benjamin Calderaio, Jr.
 
-## GitHub Pages Links
-* [Home Page](https://bennyc31.github.io/)
-* [Index Page](https://bennyc31.github.io/index.html)
-* [Earthquakes](https://bennyc31.github.io/leaflet_challenge.html)
-    * Plots earthquakes from around the world over the past 7 days
-    * Source: https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php
-* [Football Info](https://bennyc31.github.io/teaminfo.html)
-    * Contains information from 2012 - 2022
-    * Provides information for all 32 Professional Football Teams
-    * Includes a comparison of total points scored by each team
-* [Football Map](https://bennyc31.github.io/footballmap.html)
-    * Contains information from 2012 - 2022
-    * Plots each team on a map of the United States for their current location
+Personal GitHub Pages site: [bennyc31.github.io](https://bennyc31.github.io/).
 
-## Tableau
-* [America Football History](https://public.tableau.com/app/profile/ben.calderaio/viz/AmericanFootballLocationHistory/AmericanFootballHistory)
-    * Contains information for teams from multiple professional football leagues (NFL, AFL, USFL, AAFC)
-    * Each tile is interactive
+**Data Engineer, Data Analyst, Software Engineer**
 
-## GitHub Project Repositories
-* [American Football Dashboard](https://github.com/BennyC31/American-Football-Dashboard)
-    * *Coming soon*: Estimated Initial Release April 1, 2023
+I work with Python, SQL, and AWS on data engineering and analytics. I also build Flask applications and machine-learning projects in my own time.
+
+## Sites
+
+- [4agoof.com](https://4agoof.com) — a free sports-analytics site, including Games On Tap
+- [theitalianhoagie.com](https://theitalianhoagie.com) — sports picks and commentary
+- [GitHub](https://github.com/BennyC31)
+
+This is a plain HTML/CSS site. GitHub Pages serves it from the `main` branch of this repository (user site, no GitHub Actions workflow).

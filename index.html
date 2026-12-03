@@ -2,98 +2,82 @@
 <html lang="en-us">
 
 <head>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-
-  <title>Visualization Dashboard</title>
-
-  <!-- Boostrap Stylesheet -->
+  <title>Benjamin Calderaio, Jr.</title>
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
     integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-  <link rel="stylesheet" href="assets/css/bootstrap.min.css" media="screen">
-
-
-  <!-- Our own CSS stylesheet -->
   <link rel="stylesheet" href="assets/css/styles.css" media="screen">
 </head>
 
-<body class="body-wrap">
-  <!-- Start of navbar -->
-  <nav class="navbar navbar-expand-md navbar-light">
-    <a href="index.html" class="navbar-brand">Home</a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar">
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark">
+    <a href="index.html" class="navbar-brand">Benjamin Calderaio, Jr.</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar"
+      aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="navbar-collapse collapse justify-content-stretch" id="navbar">
+    <div class="navbar-collapse collapse" id="navbar">
       <ul class="navbar-nav ml-auto">
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
-            aria-haspopup="true" aria-expanded="false">
-            Sports
-          </a>
-          <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <a class="dropdown-item" href="teaminfo.html">Teams</a>
-            <a class="dropdown-item" href="footballmap.html">Locations</a>
-            <a class="dropdown-item" href="teamyearsum.html">Comparisons</a>
-            <a class="dropdown-item"
-              href="https://public.tableau.com/app/profile/ben.calderaio/viz/AmericanFootballLocationHistory/AmericanFootballHistory"
-              target="_blank">History</a>
-          </div>
+        <li class="nav-item">
+          <a class="nav-link" href="https://4agoof.com" target="_blank" rel="noopener noreferrer">4agoof.com</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="leaflet_challenge.html">Earthquakes</a>
+          <a class="nav-link" href="https://theitalianhoagie.com" target="_blank" rel="noopener noreferrer">theitalianhoagie.com</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://github.com/BennyC31" target="_blank" rel="noopener noreferrer">GitHub</a>
         </li>
       </ul>
     </div>
   </nav>
-  <!-- End of navbar -->
 
-  <!-- Start of container -->
-  <div class="container">
-    <div class="row">
-      <div class="col-md-9">
-        <div class="row">
-          <h3>Data Visualization Pages</h3>
-        </div>
-        <div>
-          <hr>
-        </div>
-        <div class="square">
-          <div>
-            <img class="img-wrap" src="./assets/images/franklinfield.jpeg" alt="Max Temperature" width="400"
-              height="400">
+  <main class="container page-content">
+    <header class="intro">
+      <h1>Benjamin Calderaio, Jr.</h1>
+      <p class="title-line">Data Engineer, Data Analyst, Software Engineer</p>
+      <p class="lead-text">
+        I work with Python, SQL, and AWS on data engineering and analytics.
+        I also build Flask applications and machine-learning projects in my own time.
+      </p>
+    </header>
+
+    <section class="row">
+      <div class="col-md-6 mb-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h2 class="card-title">4agoof.com</h2>
+            <p class="card-text">A free sports-analytics site, including Games On Tap.</p>
+            <a href="https://4agoof.com" target="_blank" rel="noopener noreferrer">Visit 4agoof.com</a>
           </div>
-          <p class="p-wrap">
-            Welcome to my GitHub page!  The main purpose is to share visualizations 
-            created during Penn Data Science Boot Camp and any personal visualizations. 
-            My main interests are in sports data, which is also the majority of data I have
-            collected over the years.  With the knowledge I gained and years of experiences working 
-            with data I have decided to start publishing this information for others to enjoy.
-          </p>
-          <p class="p-wrap">
-            The Earthquakes visualization was modified from one of Penn's challenges.  I thought it 
-            might be an interesting map to share.
-          </p>
         </div>
       </div>
+      <div class="col-md-6 mb-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h2 class="card-title">theitalianhoagie.com</h2>
+            <p class="card-text">Sports picks and commentary.</p>
+            <a href="https://theitalianhoagie.com" target="_blank" rel="noopener noreferrer">Visit theitalianhoagie.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    </div>
-    <!-- Start of Visualizations imageNav Area -->
-    <!-- End of the Visualizations imageNav Area -->
-    <!-- End of container -->
+  <footer class="site-footer">
+    <a href="https://github.com/BennyC31" target="_blank" rel="noopener noreferrer">github.com/BennyC31</a>
+  </footer>
 
-    <!-- jQuery CDN -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
-      integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
-      crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js"
-      integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
-      crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js"
-      integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
-      crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js"
+    integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js"
+    integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+    crossorigin="anonymous"></script>
 </body>
 
 </html>

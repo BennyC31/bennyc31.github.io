@@ -2,126 +2,92 @@
   background: lightseagreen;
 }
 
-.navbar-brand{
-  font-style: normal;
-  text-decoration-color: red;
+.navbar-dark .navbar-brand,
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff;
 }
 
-body{
+.navbar-dark .navbar-brand:hover,
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus {
+  color: #f8f8f8;
+}
+
+.navbar-brand {
+  font-style: normal;
+}
+
+body {
   padding: 0;
-  margin: 20px;
+  margin: 0;
+  color: #333;
+  background: #fff;
 }
 
-.body-wrap {
-  margin: 20px;
+.page-content {
+  max-width: 840px;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.intro {
+  margin-bottom: 2.5rem;
+}
+
+.intro h1 {
+  margin-bottom: 0.35rem;
+  font-size: 2rem;
+  color: #222;
+}
+
+.title-line {
+  margin-bottom: 1.25rem;
+  font-size: 1.1rem;
+  color: lightseagreen;
+}
+
+.lead-text {
+  max-width: 38rem;
+  margin-bottom: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.card {
+  border: 1px solid #e4e4e4;
+  box-shadow: none;
+}
+
+.card-title {
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+  color: lightseagreen;
+}
+
+.card-text {
+  margin-bottom: 1rem;
+}
+
+.card a {
+  color: lightseagreen;
+  font-weight: 500;
+}
+
+.card a:hover {
+  color: #1a8a86;
+  text-decoration: underline;
+}
+
+.site-footer {
+  margin: 0 0 2.5rem;
   text-align: center;
+  font-size: 0.95rem;
 }
 
-.img-wrap {
-  float: left;
-  margin: 5px;
+.site-footer a {
+  color: #666;
 }
 
-.p-wrap {
-  text-align: justify;
-  font-size: 15px;
-  margin: 20px;
+.site-footer a:hover {
+  color: lightseagreen;
 }
-h3, h4{
-  margin: 20px;
-  color:lightseagreen;
-}
-
-.col-center-text {
-  text-align: center;
-}
-
-.img-center {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  width: 50%;
-}
-.div-table{
-  margin-left: 20px;
-}
-table{
-  border: 0;
-  width: 100%;
-  font-size: 11px;
-  font-style: normal;
-}
-tr{
-  text-align: left;
-  font-style: normal;
-}
-tr:nth-child(even){
-  background-color: #f2f2f2;
-}
-th{
-  text-align: left;
-  font-style: normal;
-  /* font-size: 12px; */
-  padding: 0 5px;
-}
-td{
-  padding: 0 5px;
-}
-
-#map,
-body,
-html {
-  height: 100%;
-}
-
-.legend {
-  padding: 10px;
-  font-family: serif;
-  font-size: 16px;
-  font-weight: bold;
-  line-height: 10px;
-  color: #555;
-  background-color: white;
-  border-radius: 5px;
-  box-shadow: 0 0 5px rgba(0,0,0,0.2);
-}
-.legend .American {
-  color: red;
-}
-.legend .National {
-  color: blue;
-}
-
-.legend .under_10 {
-  color: lightgreen;
-}
-.legend .under_30 {
-  color: darkgreen;
-}
-.legend .under_50 {
-  color: gold;
-}
-.legend .under_70 {
-  color:brown;
-}
-.legend .under_90 {
-  color: darkorange;
-}
-.legend .over_90 {
-  color: red;
-}
-
-/* Adding media queries to show the drop-down, and hide the navbar when the screen is smaller than 480 pixels */
-/* @media (max-width: 480px) {
-  .navbar li {
-    padding: 10px;
-  }
-
-    .navbar ul {
-    visibility: hidden;
-  }
-
-  #nav-select {
-    visibility: visible;
-  }
-} */
